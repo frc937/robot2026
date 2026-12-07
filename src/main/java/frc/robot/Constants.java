@@ -80,6 +80,12 @@ public final class Constants {
         public static final int CHAIN_UP_LIMIT_DIO_PORT = 1; //placeholder value
         public static final int CHAIN_DOWN_LIMIT_DIO_PORT = 2; //placeholder value
     }
+
+    public static final class LEDConstants {
+    
+        public static final int LEDPort = 0;
+        public static final int LEDLength = 60; /* TODO: fix length */
+    }
     
 }
 

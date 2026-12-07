@@ -31,6 +31,7 @@ import frc.robot.command.climbers.CIAB.RaiseCIAB;
 import frc.robot.command.climbers.CIAB.RaiseCIABTimed;
 import frc.robot.command.climbers.CIABNoSwitch.LowerCIABNoSwitch;
 import frc.robot.command.climbers.CIABNoSwitch.RaiseCIABNoSwitch;
+import frc.robot.subsystem.AddressableLEDs;
 import frc.robot.subsystem.ClimberSubsystem;
 import frc.robot.subsystem.Drive;
 import frc.robot.subsystem.Shooter;
@@ -76,6 +77,8 @@ public class RobotContainer {
 
 
    public static ClimberSubsystem climber = new ClimberSubsystem();
+
+  public static AddressableLEDs addressableLEDs = new AddressableLEDs();
 
   /*
    * ************
